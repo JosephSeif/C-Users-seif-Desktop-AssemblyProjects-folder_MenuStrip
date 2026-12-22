@@ -1497,7 +1497,6 @@ FindButtonClicked:
 
     test eax, eax
     jz FindConnectionFailed
-    ; Check BN_CLICKED notification
     mov eax, r8d
     shr eax, 16
     test eax, eax
